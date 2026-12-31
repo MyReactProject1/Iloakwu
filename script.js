@@ -1,0 +1,10 @@
+const menuButton=document.querySelector('.menu-btn');
+const nav=document.querySelector('.nav');
+menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'✕':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in-view');revealObserver.unobserve(entry.target);}});},{threshold:0.12,rootMargin:'0px 0px -35px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+const topButton=document.querySelector('.to-top');
+window.addEventListener('scroll',()=>topButton.classList.toggle('visible',window.scrollY>450),{passive:true});
+topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
