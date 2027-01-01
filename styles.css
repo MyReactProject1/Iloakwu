@@ -14,3 +14,29 @@
 @keyframes detailsReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 
 @media(max-width:650px){.topbar-inner{padding:8px 0;display:flex;flex-wrap:wrap;gap:5px 12px}.topbar-inner .phone-label{width:100%;text-align:center}.topbar-inner a{font-size:10px}.brand{gap:7px}.brand-text{max-width:calc(100vw - 112px)}.brand b{font-size:12px;line-height:1.15}.brand small{font-size:6.5px}.brand-text em{font-size:8px}.hero-phones{font-size:12px!important}}
+
+/* Updated cooperative identity and prominent ICT Business Center header */
+.nav-row{min-height:96px;height:auto;padding:10px 0;gap:18px}
+.brand{min-width:0;gap:13px;flex:1}
+.brand-logo{width:72px;height:72px}
+.brand-text{min-width:0}
+.brand-organization{display:block;font-size:10px!important;line-height:1.25!important;letter-spacing:.45px;font-weight:800;color:#526356;margin-bottom:2px}
+.brand b{font-size:clamp(23px,2.2vw,31px);line-height:1.05;letter-spacing:.3px;color:#075b27}
+.brand-text em{font-size:11px;margin-top:5px}
+.brand-email{display:block;font-size:11px;font-weight:700;color:#08702e;line-height:1.35}
+.brand-email a{color:inherit}
+.brand-email a:hover{text-decoration:underline}
+@media(max-width:900px){.nav-row{gap:10px}.brand b{font-size:24px}.nav{gap:12px;font-size:12px}}
+@media(max-width:650px){
+  .nav-row{min-height:84px;height:auto;padding:8px 0;gap:5px}
+  .brand{gap:7px;align-items:center;flex:1}
+  .brand-logo{width:48px;height:48px}
+  .brand-text{max-width:none}
+  .brand-organization{font-size:7px!important;line-height:1.15!important;letter-spacing:0}
+  .brand b{font-size:clamp(17px,5vw,22px);line-height:1.02;letter-spacing:0}
+  .brand-text em{font-size:8px;line-height:1.2;margin-top:3px}
+  .brand-email{font-size:8px;line-height:1.2;margin-top:2px}
+  .desktop-break{display:none}
+  .menu-btn{font-size:23px;padding:4px}
+  .nav{top:84px}
+}
